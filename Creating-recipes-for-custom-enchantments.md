@@ -15,7 +15,9 @@ and then the name of the recipe which can be: _antigravity, assassin, autosmelt,
 it then should look like this: _ee_recipe_antigravity_
 
 You should know that the crafting grid in minecraft is 3x3
-In the plugin the slots are named from A to J starting in the top left square with A, going from left to right until the bottom right square which is J
+In the plugin the slots are named from A to J starting in the top left square with A, going from left to right until the bottom right square which is J:
+
+![Crafting grid](https://i.imgur.com/qq1CddV.png)
 
 In the file you are going to define which materials have to go in these slots, if you don't specify a material the plugin will default it to nothing (AIR). You can find a list of valid materials and the way to write them down here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 
