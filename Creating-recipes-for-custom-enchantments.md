@@ -20,6 +20,9 @@ In the plugin the slots are named from A to J starting in the top left square wi
 ![Crafting grid](https://i.imgur.com/qq1CddV.png)
 
 In the file you are going to define which materials have to go in these slots, if you don't specify a material the plugin will default it to nothing (AIR). You can find a list of valid materials and the way to write them down here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+Write down Ingredients just like I did here, under the recipe name.
+
+![Ingredients under name](https://i.imgur.com/EYpqA2R.png)
 
 The materials can be defined like this:
 
@@ -27,7 +30,7 @@ The materials can be defined like this:
 
 Materials E, F, G, H, and I will now default to AIR as they are not defined.
 
-After you defined the materials you want the recipe to use you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts.
+After you defined the materials you want the recipe to use you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts. Exactly as I typed it here.
 This list is going to contain the amount for every item, ALSO the ones you didn't specify!
 It will look like this:
 
