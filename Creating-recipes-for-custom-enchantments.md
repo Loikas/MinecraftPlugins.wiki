@@ -1,7 +1,6 @@
 ## A guide to changing custom enchantment recipes in ExpandedEnchants
 If you don't like the default crafting recipes for custom enchantments added by this plugin you can override them by adding custom enchantments yourself.
 This is lucky for you not difficult at all.
-### At the moment you can not change materials into advanced items like potions or enchanted books
 How you can do this is as follows:
 
 First go to the ExpandedEnchants folder in your plugins folder and create a new file named 'recipes.yml'
@@ -30,7 +29,7 @@ The materials can be defined like this:
 ![Define ingredients](https://i.imgur.com/oky3I5s.png?1)
 
 Materials E, F, G, H, and I will now default to AIR as they are not defined. But you can ofcourse define them like you want.
-
+### At the moment you can NOT change materials into advanced items like potions or enchanted books
 After you defined the materials you want the recipe to use, you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts. Exactly as I typed it here.
 This list is going to contain the amount for every item, ALSO the ones you didn't specify!
 It will look like this:
