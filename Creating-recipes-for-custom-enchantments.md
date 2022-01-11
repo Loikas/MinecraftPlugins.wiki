@@ -9,4 +9,7 @@ The folder should now have 3 files: config.yml, recipes.yml and SaveData.yml
 Open your newly created recipes.yml and add the name of the recipe you want to alter this can be one of these:
 * ee_recipe_antigravity
 * ee_recipe_assassin
+
+`odiodid`
+
 https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
