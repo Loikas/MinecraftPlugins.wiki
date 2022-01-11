@@ -28,7 +28,7 @@ The materials can be defined like this:
 
 ![Define ingredients](https://i.imgur.com/oky3I5s.png?1)
 
-Materials E, F, G, H, and I will now default to AIR as they are not defined.
+Materials E, F, G, H, and I will now default to AIR as they are not defined. But you can ofcourse define them like you want.
 
 After you defined the materials you want the recipe to use you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts. Exactly as I typed it here.
 This list is going to contain the amount for every item, ALSO the ones you didn't specify!
