@@ -20,5 +20,19 @@ In the plugin the slots are named from A to J starting in the top left square wi
 In the file you are going to define which materials have to go in these slots, if you don't specify a material the plugin will default it to nothing (AIR). You can find a list of valid materials and the way to write them down here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 
 The materials can be defined like this:
-![](https://imgur.com/a/Pm6LMcw.png)
 
+![Define ingredients](https://i.imgur.com/oky3I5s.png?1)
+
+Materials E, F, G, H, and I will now default to AIR as they are not defined.
+
+After you defined the materials you want the recipe to use you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts.
+This list is going to contain the amount for every item, ALSO the ones you didn't specify!
+It will look like this:
+
+![Define amounts](https://i.imgur.com/KLUrScO.png)
+
+As you can see materials E through I are all set to 0. Not doing this will cause the plugin to give an error.
+
+That's it! You now have to reload your server to make sure the changes show up. To change other recipes just copy it and paste it below the first one.
+
+![Result](https://i.imgur.com/eRlAi0M.png)
