@@ -1,3 +1,5 @@
+
+***
 ## A guide to changing custom enchantment recipes in ExpandedEnchants
 If you don't like the default crafting recipes for custom enchantments added by this plugin you can override them by adding custom enchantments yourself.
 This is lucky for you not difficult at all.
