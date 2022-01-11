@@ -22,7 +22,7 @@ In the plugin the slots are named from A to J starting in the top left square wi
 In the file you are going to define which materials have to go in these slots, if you don't specify a material the plugin will default it to nothing (AIR). You can find a list of valid materials and the way to write them down here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 Write down Ingredients just like I did here, under the recipe name.
 
-![Ingredients under name](https://i.imgur.com/KjuCkK7.png)
+![Ingredients under name](https://i.imgur.com/EwL9oPW.png)
 
 The materials can be defined like this:
 
