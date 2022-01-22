@@ -29,7 +29,9 @@ The materials can be defined like this:
 ![Define ingredients](https://i.imgur.com/oky3I5s.png?1)
 
 Materials E, F, G, H, and I will now default to AIR as they are not defined. But you can ofcourse define them like you want.
-### At the moment you can NOT change materials into advanced items like potions or enchanted books
+
+To add advanced items like potions or enchanted books look here: [adding advanced items](https://github.com/Loikas/ExpandedEnchants/wiki/Adding-advanced-items)
+
 After you defined the materials you want the recipe to use, you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts. Exactly as I typed it here.
 This list is going to contain the amount for every item, ALSO the ones you didn't specify!
 It will look like this:
