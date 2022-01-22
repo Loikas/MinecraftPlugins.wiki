@@ -10,7 +10,7 @@ Open your newly created recipes.yml and add the name of the recipe you want to a
 
 _ee_recipe__
 
-and then the name of the recipe which can be: _antigravity, assassin, autosmelt, beheading, deflect, disarming, disruption, direct, elemental, owleyes,  expboost, feedingmodule, gourmand, healthboost, heavenslightness, icy, lavawalker, leaping, lifesteal, lumberjack, replanting, shadowstep, soulbound, stepping, stonefists, thermalplating, traveler, unbreakable, veinmine_ or _wide_
+and then the name of the recipe which can be: _antigravity, assassin, autosmelt, beheading, deflect, disarming, disruption, direct, elemental, owleyes,  expboost, feedingmodule, gourmand, healthboost, heavenslightness, icy, lavawalker, leaping, lifesteal, lumberjack, replanting, shadowstep, soulbound, splitting, stepping, stonefists, thermalplating, traveler, unbreakable, veinmine_ or _wide_
 
 it then should look like this: _ee_recipe_antigravity_
 
