@@ -4,7 +4,7 @@ For the ease of this tutorial I will be using the same recipes as in the creatin
 
 ***
 
-## Enchanted book:
+## Enchanted book
 Adding a custom enchanted book is very easy but needs to be done correctly for it to work properly. 
 To start off I will change the B ingredient to an ENCHANTED_BOOK as this is the only place where we can put one, and I will change the amount to 1.
 
@@ -29,7 +29,7 @@ In the end it should look something like this:
 
 ***
 
-## Potion:
+## Potion
 Adding potions is almost the same as adding enchanted books. But now we will instead of changing B into an enchanted book we will change it into POTION.
 This can also be SPLASH_POTION or LINGERING_POTION depending on the type you want. And again we will change the amount to 1.
 
