@@ -30,7 +30,7 @@ The materials can be defined like this:
 
 Materials E, F, G, H, and I will now default to AIR as they are not defined. But you can ofcourse define them like you want.
 
-To add advanced items like potions or enchanted books look here: [adding advanced items](https://github.com/Loikas/ExpandedEnchants/wiki/Adding-advanced-items)
+To add advanced items like potions or enchanted books look here: [Adding advanced items](https://github.com/Loikas/ExpandedEnchants/wiki/Adding-advanced-items)
 
 After you defined the materials you want the recipe to use, you can define the amount of each item needed for the recipe. For this we are gonna make a new list under Ingredients called Amounts. Exactly as I typed it here.
 This list is going to contain the amount for every item, ALSO the ones you didn't specify!
@@ -39,6 +39,7 @@ It will look like this:
 ![Define amounts](https://i.imgur.com/KLUrScO.png)
 
 As you can see materials E through I are all set to 0. Not doing this will cause the plugin to give an error.
+Make sure that if you used the same material multiple times, for example grass in every corner, the amount for all items that are the same is also the same. Otherwise the plugin won't handle it correctly.
 
 That's it! You now have to reload your server to make sure the changes show up. To change other recipes just copy it and paste it below the first one.
 
