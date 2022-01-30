@@ -10,7 +10,7 @@ The list of enchantment names has to consist of valid enchantment names which ca
 
 The example in the config has minecraf:sharpness:20
 Where sharpness is the enchantment and the max level it can become is 20.
-Bear in mind that if you make it so enchantments can go to level 50 using packages, these enchantments can be disenchanted and put on books.
+Bear in mind that if you make it so enchantments can go to for example level 50 using packages, these enchantments can be disenchanted and put on books.
 
 The custom enchantment names are: _minecraft:ee_assassin, minecraft:ee_unbreakable, minecraft:ee_direct, minecraft:ee_autosmelt, minecraft:ee_antigravity, minecraft:ee_beheading, minecraft:ee_expboost, minecraft:ee_lavawalker, minecraft:ee_traveler, minecraft:ee_healthboost, minecraft:ee_stonefists, minecraft:ee_leaping, minecraft:ee_owleyes, minecraft:ee_heavenslightness, minecraft:ee_thermalplating, minecraft:ee_lifesteal, minecraft:ee_icy, minecraft:ee_deflect, minecraft:ee_lumberjack, minecraft:ee_veinmine, minecraft:ee_wide, minecraft:ee_feedingmodule, minecraft:ee_stepping, minecraft:ee_gourmand, minecraft:ee_shadowstep, minecraft:ee_soulbound, minecraft:ee_splitting, minecraft:ee_replanting, minecraft:ee_elemental, minecraft:ee_disarming and minecraft:ee_disruption_
 
