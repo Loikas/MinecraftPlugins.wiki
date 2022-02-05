@@ -12,7 +12,8 @@ The name has to be the name of the enchantment which for vanilla enchants can be
 
 The max level can be anything you'd like. If no max level is specified it will default to the vanilla max level. This can go as high as you want except for lure, depth strider and quick shot. Those are automatically capped.
 
-The level definition is a list of levels with a price. If a level isn't specified the plugin will take the the next lower level it can find. For example if you specify level 1 and 2 and a player wants to buy level 3 the plugin will take the price you specified at level 2 because its the closests lower level.
+The level definition is a list of levels with a price. If a level isn't specified the plugin will take the the next lower level it can find. For example if you specify level 1 and 2 and a player wants to buy level 3 the plugin will take the price you specified at level 2 because its the closests lower level. 
+When defining a level you have to define 3 things. The level which is gonna be bought, de price this level will cost and the chance this is gonna be succesful. If you set it to 100 a player will always succeed in buying the enchant. If you set it to 50 its going to fail half of the time and they will lose their money. 
 
 At the top you can define incompatible enchants when buying enchants. In the example veinmine is made incompatible with efficiency. When using books these two enchants can still be combined but if you have a pickaxe with either veinmine or efficiency the other one can't be bought onto that specific item.
 
