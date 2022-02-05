@@ -16,4 +16,4 @@ The level definition is a list of levels with a price. If a level isn't specifie
 
 At the top you can define incompatible enchants when buying enchants. In the example veinmine is made incompatible with efficiency. When using books these two enchants can still be combined but if you have a pickaxe with either veinmine or efficiency the other one can't be bought onto that specific item.
 
-[Buy preview](https://i.imgur.com/chL6wN9.png)
+![Buy preview](https://i.imgur.com/chL6wN9.png)
