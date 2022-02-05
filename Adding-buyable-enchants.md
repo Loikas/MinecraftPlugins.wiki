@@ -1,8 +1,10 @@
 Since update 1.5 it is possible to add enchantments which you can buy when integrating ExpandedEnchants with vault.
-You can find the example for this at the bottom of the config file.
+You can find the example for this at the bottom of this page.
 
 If you have Vault installed on your server you can make it possible for players to buy enchantments using money instead of enchanting items via an enchanting table. You can very easily create buyable enchantments in the config file. Here you can specify which enchantments you can buy and which max level they can become when buying them.
 
+
+First create a new file in the ExpandedEnchants folder inside the plugins folder and call it buy.yml
 Making buyable enchantments is really easy. They need to consist of 3 things: An enchant, a price per level and optionally a max level.
 And they need to be defined within an item. For example you can specify which enchants can be bought for pickaxes. 
 The item name is mandatory and can be any of the following: Sword, Pickaxe, Axe, Shovel, Hoe, Bow, Crossbow, Elytra, Helmet, Chestplate, Leggings, Boots
