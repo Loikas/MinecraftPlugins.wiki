@@ -82,6 +82,13 @@
 * **Max level**: 1
 
 ***
+# Flaming Fall
+* **Description**: Set all nearby enemies on fire when you take falldamage.
+* **Can be enchanted on**: Boots
+* **Incompatible with**: Feather Falling
+* **Max level**: 1
+
+***
 # Gourmand
 * **Description**: Food becomes more delicious and restores more hunger. Compatible with Feeding Module.
 * **Can be enchanted on**: Helmets
